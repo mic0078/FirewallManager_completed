@@ -6,7 +6,7 @@ INSTALACJA:
 2. Install-FirewallMenu.bat jako Admin
 
 UZYCIE:
-- PPM na .exe lub .lnk -> Zablokuj/Odblokuj w Firewall
+- PPM na .exe lub .lnk -> Zablokuj/Odblokuj w Firewall z menu kontekstowego z SHIIFT
 - Lub uruchom FirewallBlocker.ps1 (GUI)
 
 SPRAWDZENIE:
