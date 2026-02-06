@@ -1,0 +1,15 @@
+FIREWALL MANAGER
+================
+
+INSTALACJA:
+1. Uninstall-FirewallMenu.bat jako Admin (jesli byla stara wersja)
+2. Install-FirewallMenu.bat jako Admin
+
+UZYCIE:
+- PPM na .exe lub .lnk -> Zablokuj/Odblokuj w Firewall
+- Lub uruchom FirewallBlocker.ps1 (GUI)
+
+SPRAWDZENIE:
+Get-NetFirewallRule -DisplayName "BLOCKED_*"
+
+UWAGA: Wszystkie pliki musza byc w tym samym folderze!
