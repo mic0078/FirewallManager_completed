@@ -13,3 +13,7 @@ SPRAWDZENIE:
 Get-NetFirewallRule -DisplayName "BLOCKED_*"
 
 UWAGA: Wszystkie pliki musza byc w tym samym folderze!
+
+Po pierwszym uruchomieniu program skanuje rejestr, menu start by sobie poukładać co potrzeba, chwile to może potrwać !!!
+
+Dodatkowo jest dosępny z menu kontekstowego z użyciem klawfisze SHIFT. Czyli ekran pulpitu, prawy klik z SHIFT, powieninn być na górze bezpośredni dostęp do blokowania.
